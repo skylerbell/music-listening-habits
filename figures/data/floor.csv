@@ -1,0 +1,5 @@
+row,early,late,finish,rule
+all plays,0.360744,0.13117,0.508086,-1
+after an early skip,0.752569,0.087697,0.159734,0
+after a late skip,0.429456,0.22671,0.343834,1
+after a finish,0.0648322,0.137378,0.79779,2

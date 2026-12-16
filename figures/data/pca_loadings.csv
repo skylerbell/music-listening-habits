@@ -1,0 +1,27 @@
+part,label,pc1,pc2
+history with the song,plays of this track,0.0164752,-0.484958
+history with the song,plays of this artist,0.061575,-0.418191
+history with the song,track's past r,0.146979,-0.0711424
+history with the song,first play of track,0.0196281,0.491159
+history with the song,first play of artist,-0.009075,0.355349
+history with the song,liked,-0.0208846,-0.43037
+last ten outcomes,skip 1 back,-0.293536,0.030803
+last ten outcomes,skip 2 back,-0.28714,0.00107693
+last ten outcomes,skip 3 back,-0.290458,0.00243646
+last ten outcomes,skip 4 back,-0.292728,-0.00391583
+last ten outcomes,skip 5 back,-0.293922,-0.000325088
+last ten outcomes,skip 6 back,-0.292163,-0.00134711
+last ten outcomes,skip 7 back,-0.288254,-0.00817299
+last ten outcomes,skip 8 back,-0.283891,-0.0123979
+last ten outcomes,skip 9 back,-0.276263,-0.00905613
+last ten outcomes,skip 10 back,-0.266355,-0.0122898
+last ten outcomes,last one was late,-0.0542311,0.0971357
+the moment,hour (sin),0.0218028,-0.0174949
+the moment,hour (cos),-0.0160791,-0.0208346
+the moment,weekday (sin),0.0137898,0.0417936
+the moment,weekday (cos),-0.0301244,0.0186825
+the moment,shuffle on,-0.2542,-0.0914833
+the moment,began after a skip,-0.285924,-0.0266011
+the moment,I picked it,0.00156463,0.0966051
+the moment,I went back,-0.0227509,0.00600536
+the moment,other start,0.0199866,-0.00049332

@@ -1,0 +1,17 @@
+PASS  softmax gradient vs finite differences (max abs diff): 1.74e-10 (limit 1e-06)
+PASS  softmax: largest loss increase between steps: 0.00e+00 (limit 1e-12)
+PASS  softmax vs scikit-learn LogisticRegression (max abs prob diff): 1.44e-06 (limit 0.0001)
+PASS  ridge vs scikit-learn Ridge (max abs coef diff): 2.22e-16 (limit 1e-08)
+PASS  PCA components orthonormal (max |V V^T - I|): 4.44e-16 (limit 1e-10)
+PASS  PCA vs scikit-learn (max abs diff, sign-free): 2.78e-16 (limit 1e-08)
+PASS  PCA variance ratios vs scikit-learn: 1.67e-16 (limit 1e-08)
+PASS  EM: largest log-likelihood decrease: 0.00e+00 (limit 1e-06)
+PASS  GMM means vs scikit-learn: 1.80e-08 (limit 0.0001)
+PASS  GMM weights vs scikit-learn: 1.69e-08 (limit 0.0001)
+PASS  boundary vs scikit-learn's crossing point: 6.70e-07 (limit 0.0001)
+PASS  one-score softmax gradient vs finite differences: 2.89e-10 (limit 1e-06)
+PASS  one-score softmax: largest loss increase between steps: 0.00e+00 (limit 1e-12)
+PASS  one-score softmax vs SciPy L-BFGS on the same loss (max abs prob diff): 1.09e-07 (limit 0.0001)
+PASS  one-score softmax = free softmax with w_mid = (w_first + w_last)/2: 0.00e+00 (limit 1e-12)
+
+ALL CHECKS PASSED

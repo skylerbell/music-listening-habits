@@ -1,0 +1,7 @@
+/data/
+results/cache/
+Spotify Extended Streaming History/
+Spotify Account Data/
+__pycache__/
+*.pyc
+.DS_Store
